@@ -1,0 +1,10 @@
+{
+    "user": {
+        "id": 1,
+        "template_id": 1,
+        "name": "Иван",
+        "bonus": "10000.0"
+    },
+    "operation_id": 45,
+    "write_off": 150
+}
